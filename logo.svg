@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 120" width="100%" height="100%">
+  <defs>
+    <!-- Premium Golden Gradients -->
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCE881" />
+      <stop offset="30%" stop-color="#C59F28" />
+      <stop offset="70%" stop-color="#9A7611" />
+      <stop offset="100%" stop-color="#FCE881" />
+    </linearGradient>
+    <linearGradient id="goldTextGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FCE881" />
+      <stop offset="50%" stop-color="#D4AF37" />
+      <stop offset="100%" stop-color="#AA7C11" />
+    </linearGradient>
+    <filter id="goldGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Medal Icon -->
+  <g transform="translate(10, 10)">
+    <!-- Outer Rim -->
+    <circle cx="50" cy="50" r="46" fill="none" stroke="url(#goldGrad)" stroke-width="4" filter="url(#goldGlow)" />
+    <!-- Inner Circle -->
+    <circle cx="50" cy="50" r="40" fill="#141C2C" stroke="url(#goldGrad)" stroke-width="1" />
+    
+    <!-- Stylized Alfred Nobel Profile Silhoutte -->
+    <path d="M 46 22 
+             C 49 22, 53 23, 56 26 
+             C 58 28, 59 31, 57 34 
+             C 56 36, 58 37, 59 38 
+             C 61 39, 63 38, 64 40 
+             C 65 42, 64 45, 61 46 
+             C 59 47, 59 49, 61 51 
+             C 63 53, 67 52, 66 57
+             C 65 60, 62 61, 59 62
+             C 56 63, 54 66, 52 69
+             C 50 72, 48 76, 43 78
+             L 38 78
+             C 38 72, 41 68, 41 64
+             C 41 60, 39 57, 39 53
+             C 39 49, 41 45, 41 41
+             C 41 37, 43 33, 43 29
+             C 43 25, 44 22, 46 22 Z" 
+          fill="url(#goldGrad)" />
+          
+    <!-- Laurel Wreath Leaves (Bottom) -->
+    <path d="M 28 72 C 30 75, 34 78, 38 80 C 37 77, 34 75, 31 72 Z" fill="url(#goldGrad)" />
+    <path d="M 72 72 C 70 75, 66 78, 62 80 C 63 77, 66 75, 69 72 Z" fill="url(#goldGrad)" />
+    <!-- Star on Medal -->
+    <polygon points="50,44 52,48 57,48 53,51 55,56 50,53 45,56 47,51 43,48 48,48" fill="url(#goldGrad)" />
+  </g>
+
+  <!-- Typography Text -->
+  <g transform="translate(130, 0)">
+    <!-- Main Title -->
+    <text x="0" y="58" 
+          font-family="'Cormorant Garamond', 'Georgia', serif" 
+          font-size="36" 
+          font-weight="700" 
+          letter-spacing="4" 
+          fill="url(#goldTextGrad)">NOBEL</text>
+          
+    <text x="0" y="92" 
+          font-family="'Inter', 'Arial', sans-serif" 
+          font-size="16" 
+          font-weight="300" 
+          letter-spacing="8" 
+          fill="#94A3B8">EXHIBITION</text>
+          
+    <!-- Decorative Separator Line -->
+    <line x1="0" y1="68" x2="200" y2="68" stroke="url(#goldGrad)" stroke-width="1" opacity="0.6" />
+  </g>
+</svg>

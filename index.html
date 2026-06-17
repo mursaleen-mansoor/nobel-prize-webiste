@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nobel Prize Exhibition - Legacy of Alfred Nobel & Laureates</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Explore the prestigious history of the Nobel Prize, view details of famous laureates and historical nominations, watch videos of important inventions, and study Alfred Nobel's lasting will.">
+  <meta name="keywords" content="Nobel Prize, Alfred Nobel, Physics, Chemistry, Medicine, Literature, Peace, Economics, Laureates, Nominations, Inventions">
+  <meta name="author" content="Nobel Exhibition Team">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="logo.svg">
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Loading Animation Overlay -->
+  <div id="loading-overlay">
+    <div class="loader-logo"></div>
+    <div class="loader-text">NOBEL EXHIBITION</div>
+  </div>
+
+  <!-- Header & Navigation -->
+  <header class="app-header">
+    <div class="container header-container">
+      <!-- Logo -->
+      <a href="#/home" class="logo-link">
+        <img src="logo.svg" alt="Nobel Prestige Logo">
+      </a>
+      
+      <!-- Hamburger Menu for Mobile -->
+      <button id="mobile-toggle" class="mobile-nav-toggle" aria-label="Toggle navigation menu">
+        <i class="fas fa-bars"></i>
+      </button>
+
+      <!-- Navigation links -->
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#/home" class="nav-link">Home</a>
+        <a href="#/about" class="nav-link">About</a>
+        <a href="#/gallery" class="nav-link">Gallery</a>
+        <a href="#/categories" class="nav-link">Categories</a>
+        <a href="#/sitemap" class="nav-link">Sitemap</a>
+        <a href="#/faq" class="nav-link">FAQs</a>
+        <a href="#/contact" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Dynamic Content Area -->
+  <main id="app-content">
+    <!-- Pages are dynamically rendered here by app.js -->
+  </main>
+
+  <!-- Dynamic Career / Category Detail Modal -->
+  <div id="laureate-modal" class="modal-overlay" onclick="closeLaureateModal()">
+    <div id="laureate-modal-content" class="modal-container" onclick="event.stopPropagation()">
+      <!-- Content populated dynamically -->
+    </div>
+  </div>
+
+  <!-- App Footer -->
+  <footer class="app-footer">
+    <div class="footer-decor-circle"></div>
+    <div class="container footer-top">
+      <!-- About / Branding Column -->
+      <div class="footer-info">
+        <img src="logo.svg" alt="Nobel Prestige Logo" style="height: 42px; margin-bottom: 1.25rem;">
+        <p>A digital archive and interactive exhibition celebrating the greatest minds and breakthroughs in human history. Administered under the historic spirit of Alfred Nobel's will.</p>
+      </div>
+      
+      <!-- Quick Links Column -->
+      <div class="footer-links-col">
+        <h4>Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="#/home">Home</a></li>
+          <li><a href="#/about">About Us</a></li>
+          <li><a href="#/gallery">Gallery</a></li>
+          <li><a href="#/categories">Categories</a></li>
+        </ul>
+      </div>
+
+      <!-- More Links Column -->
+      <div class="footer-links-col">
+        <h4>More Pages</h4>
+        <ul class="footer-links">
+          <li><a href="#/sitemap">Site Map</a></li>
+          <li><a href="#/faq">FAQs</a></li>
+          <li><a href="#/contact">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Newsletter Column -->
+      <div class="footer-newsletter">
+        <h4>Newsletter</h4>
+        <p style="font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 0.75rem;">Get notifications on Nobel Prize Announcements.</p>
+        <div class="newsletter-form">
+          <input type="email" placeholder="Your email address" class="newsletter-input" aria-label="Email Address">
+          <button type="submit" class="newsletter-btn" onclick="alert('Thank you for subscribing to Nobel Announcements!')">Join</button>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Legal / Copy row -->
+    <div class="container footer-bottom">
+      <div class="footer-copy">
+        &copy; 2026 Nobel Prize Digital Exhibition. Developed for educational purposes. All details belong to respective archives.
+      </div>
+      <!-- Social channels -->
+      <div class="footer-socials">
+        <a href="https://twitter.com" target="_blank" aria-label="Follow us on Twitter"><i class="fab fa-twitter"></i></a>
+        <a href="https://facebook.com" target="_blank" aria-label="Like us on Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://youtube.com" target="_blank" aria-label="Subscribe to our YouTube"><i class="fab fa-youtube"></i></a>
+        <a href="https://linkedin.com" target="_blank" aria-label="Connect with us on LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script Files Dependencies -->
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
